@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Two Numbers</title>
+    <script>
+        function addNumbers() {
+            
+            var num1 = parseFloat(document.getElementById("number1").value);
+            var num2 = parseFloat(document.getElementById("number2").value);
+
+            if (isNaN(num1) || isNaN(num2)) {
+                document.getElementById("result").innerHTML = "Please enter valid numbers!";
+                return;
+            }
+
+            
+            var sum = num1 + num2;
+
+            document.getElementById("result").innerHTML = "Sum: " + sum;
+        }
+    </script>
+</head>
+<body>
+
+    <h2>Add Two Numbers</h2>
+
+    <label>Enter First Number:</label>
+    <input type="text" id="number1"><br><br>
+
+    <label>Enter Second Number:</label>
+    <input type="text" id="number2"><br><br>
+
+    <button onclick="addNumbers()">Add</button>
+
+    <h3 id="result"></h3>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
